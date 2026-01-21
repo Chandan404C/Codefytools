@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Codefy Tools | Free Online Tools for Developers & Creators</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
+                <i class="fas fa-code me-2 text-primary"></i>
+                <span class="text-primary">Codefy Tools</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#tools">All Tools</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                </ul>
+                
+                <div class="d-flex">
+                    <a href="#tools" class="btn btn-primary btn-sm">
+                        <i class="fas fa-rocket me-1"></i> Start Using
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-80">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-4 animate__animated animate__fadeInUp">
+                        Powerful Tools for
+                        <span class="text-primary">Developers</span> &
+                        <span class="text-primary">Creators</span>
+                    </h1>
+                    <p class="lead mb-4 animate__animated animate__fadeInUp animate__delay-1s">
+                        Free, fast, and secure online tools for image processing, 
+                        code formatting, file conversion, and more. No registration required.
+                    </p>
+                    <div class="d-flex gap-3 animate__animated animate__fadeInUp animate__delay-2s">
+                        <a href="#tools" class="btn btn-primary btn-lg px-4">
+                            <i class="fas fa-tools me-2"></i> Explore Tools
+                        </a>
+                        <a href="#features" class="btn btn-outline-primary btn-lg px-4">
+                            <i class="fas fa-play-circle me-2"></i> How It Works
+                        </a>
+                    </div>
+                    
+                    <!-- Stats -->
+                    <div class="row mt-5 pt-3">
+                        <div class="col-4">
+                            <div class="text-center">
+                                <h3 class="fw-bold text-primary">50+</h3>
+                                <p class="text-muted mb-0">Tools</p>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="text-center">
+                                <h3 class="fw-bold text-primary">100%</h3>
+                                <p class="text-muted mb-0">Free</p>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="text-center">
+                                <h3 class="fw-bold text-primary">∞</h3>
+                                <p class="text-muted mb-0">Unlimited Use</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="hero-illustration animate__animated animate__fadeInRight">
+                        <div class="floating-card card1">
+                            <i class="fas fa-image text-primary"></i>
+                            <span>Image Tools</span>
+                        </div>
+                        <div class="floating-card card2">
+                            <i class="fas fa-file-code text-success"></i>
+                            <span>Code Tools</span>
+                        </div>
+                        <div class="floating-card card3">
+                            <i class="fas fa-exchange-alt text-warning"></i>
+                            <span>Converters</span>
+                        </div>
+                        <div class="floating-card card4">
+                            <i class="fas fa-shield-alt text-info"></i>
+                            <span>Security</span>
+                        </div>
+                        <div class="main-card">
+                            <i class="fas fa-code fa-3x text-primary mb-3"></i>
+                            <h4>Codefy Tools</h4>
+                            <p class="mb-0">All-in-One Toolkit</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Grid Section -->
+    <!-- Tools Grid Section -->
+<section id="tools" class="py-5 tools-section">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title">Our Popular <span class="text-primary">Tools</span></h2>
+            <p class="text-muted">Browse our collection of free online tools</p>
+            
+            <!-- Tool Categories -->
+            <div class="d-flex flex-wrap justify-content-center gap-2 mb-4">
+                <button class="btn btn-outline-primary category-btn active" data-category="all">
+                    All Tools
+                </button>
+                <button class="btn btn-outline-primary category-btn" data-category="image">
+                    <i class="fas fa-image me-1"></i> Image Tools
+                </button>
+                <button class="btn btn-outline-primary category-btn" data-category="converter">
+                    <i class="fas fa-exchange-alt me-1"></i> Converters
+                </button>
+                <button class="btn btn-outline-primary category-btn" data-category="code">
+                    <i class="fas fa-code me-1"></i> Code Tools
+                </button>
+                <button class="btn btn-outline-primary category-btn" data-category="text">
+                    <i class="fas fa-font me-1"></i> Text Tools
+                </button>
+            </div>
+        </div>
+
+        <!-- Tools Grid -->
+        <div class="row g-4" id="toolsGrid">
+            <!-- Image Compressor -->
+            <div class="col-lg-4 col-md-6">
+                <div class="tool-card" data-category="image">
+                    <div class="tool-icon image">
+                        <i class="fas fa-compress-alt"></i>
+                    </div>
+                    
+                    <div class="tool-badges">
+                        <span class="tool-badge featured">Featured</span>
+                        <span class="tool-badge popular">Popular</span>
+                    </div>
+                    
+                    <h4>Image Compressor</h4>
+                    <p class="tool-description">
+                        Reduce image file size while maintaining quality. Compress JPG, PNG, WebP images.
+                    </p>
+                    
+                    <!-- <div class="tool-stats">
+                        <div class="tool-stat">
+                            <i class="fas fa-star text-warning"></i>
+                            <span>4.8</span>
+                        </div>
+                        <div class="tool-stat">
+                            <i class="fas fa-users text-primary"></i>
+                            <span>10K+</span>
+                        </div>
+                        <div class="tool-stat">
+                            <i class="fas fa-image text-info"></i>
+                            <span>Image</span>
+                        </div>
+                    </div> -->
+                    
+                    <div class="mt-3">
+                        <a href="../IMAGE_COMPRESSOR/index.html" class="btn btn-sm btn-primary w-100">
+                            <i class="fas fa-play-circle me-1"></i> Use Tool
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Universal File Converter -->
+            <div class="col-lg-4 col-md-6">
+                <div class="tool-card" data-category="converter">
+                    <div class="tool-icon converter">
+                       <i class="fa-solid fa-qrcode"></i>
+                    </div>
+                    
+                    <div class="tool-badges">
+                        <span class="tool-badge featured">Featured</span>
+                        <span class="tool-badge new">New</span>
+                    </div>
+                    
+                    <h4>Link To QRcode Converter</h4>
+                    <p class="tool-description">
+                        Convert any link to a modern QR code.
+                    </p>
+                    
+                    <!-- <div class="tool-stats">
+                        <div class="tool-stat">
+                            <i class="fas fa-star text-warning"></i>
+                            <span>4.9</span>
+                        </div>
+                        <div class="tool-stat">
+                            <i class="fas fa-users text-primary"></i>
+                            <span>5K+</span>
+                        </div>
+                        <div class="tool-stat">
+                            <i class="fas fa-exchange-alt text-info"></i>
+                            <span>Converter</span>
+                        </div>
+                    </div> -->
+                    
+                    <div class="mt-3">
+                        <a href="../QRCODEGENARATOR/index.html" class="btn btn-sm btn-primary w-100">
+                            <i class="fas fa-play-circle me-1"></i> Use Tool
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- PDF to Image -->
+            <div class="col-lg-4 col-md-6">
+                <div class="tool-card" data-category="converter">
+                    <div class="tool-icon converter">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    
+                    <div class="tool-badges">
+                        <span class="tool-badge new">New</span>
+                    </div>
+                    
+                    <h4>PDF to Image</h4>
+                    <p class="tool-description">
+                        Convert PDF pages to high-quality images (JPG, PNG, WebP).
+                    </p>
+                    
+                    <!-- <div class="tool-stats">
+                        <div class="tool-stat">
+                            <i class="fas fa-star text-warning"></i>
+                            <span>4.7</span>
+                        </div>
+                        <div class="tool-stat">
+                            <i class="fas fa-users text-primary"></i>
+                            <span>3K+</span>
+                        </div>
+                        <div class="tool-stat">
+                            <i class="fas fa-exchange-alt text-info"></i>
+                            <span>Converter</span>
+                        </div>
+                    </div> -->
+                    
+                    <div class="mt-3">
+                        <a href="../IMAGE_COMPRESSOR/converter.html" class="btn btn-sm btn-primary w-100">
+                            <i class="fas fa-play-circle me-1"></i> Use Tool
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Code Formatter -->
+            <!-- <div class="col-lg-4 col-md-6">
+                <div class="tool-card" data-category="code">
+                    <div class="tool-icon code">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    
+                    <div class="tool-badges">
+                        <span class="tool-badge popular">Popular</span>
+                    </div>
+                    
+                    <h4>Code Formatter</h4>
+                    <p class="tool-description">
+                        Beautify and format HTML, CSS, JavaScript, JSON code with proper indentation.
+                    </p>
+                    
+                    <div class="tool-stats">
+                        <div class="tool-stat">
+                            <i class="fas fa-star text-warning"></i>
+                            <span>4.8</span>
+                        </div>
+                        <div class="tool-stat">
+                            <i class="fas fa-users text-primary"></i>
+                            <span>15K+</span>
+                        </div>
+                        <div class="tool-stat">
+                            <i class="fas fa-code text-info"></i>
+                            <span>Code</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-3">
+                        <a href="code-formatter.html" class="btn btn-sm btn-primary w-100">
+                            <i class="fas fa-play-circle me-1"></i> Use Tool
+                        </a>
+                    </div>
+                </div>
+            </div> -->
+            
+            <!-- Image Resizer -->
+            <!-- <div class="col-lg-4 col-md-6">
+                <div class="tool-card" data-category="image">
+                    <div class="tool-icon image">
+                        <i class="fas fa-expand-alt"></i>
+                    </div>
+                    
+                    <h4>Image Resizer</h4>
+                    <p class="tool-description">
+                        Resize images to any dimension while maintaining aspect ratio.
+                    </p>
+                    
+                    <div class="tool-stats">
+                        <div class="tool-stat">
+                            <i class="fas fa-star text-warning"></i>
+                            <span>4.6</span>
+                        </div>
+                        <div class="tool-stat">
+                            <i class="fas fa-users text-primary"></i>
+                            <span>8K+</span>
+                        </div>
+                        <div class="tool-stat">
+                            <i class="fas fa-image text-info"></i>
+                            <span>Image</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-3">
+                        <a href="image-resizer.html" class="btn btn-sm btn-primary w-100">
+                            <i class="fas fa-play-circle me-1"></i> Use Tool
+                        </a>
+                    </div>
+                </div>
+            </div> -->
+            
+            <!-- Background Remover -->
+            <!-- <div class="col-lg-4 col-md-6">
+                <div class="tool-card" data-category="image">
+                    <div class="tool-icon image">
+                        <i class="fas fa-user-check"></i>
+                    </div>
+                    
+                    <div class="tool-badges">
+                        <span class="tool-badge featured">Featured</span>
+                    </div>
+                    
+                    <h4>Background Remover</h4>
+                    <p class="tool-description">
+                        Remove background from images automatically with AI technology.
+                    </p>
+                    
+                    <div class="tool-stats">
+                        <div class="tool-stat">
+                            <i class="fas fa-star text-warning"></i>
+                            <span>4.9</span>
+                        </div>
+                        <div class="tool-stat">
+                            <i class="fas fa-users text-primary"></i>
+                            <span>12K+</span>
+                        </div>
+                        <div class="tool-stat">
+                            <i class="fas fa-image text-info"></i>
+                            <span>Image</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-3">
+                        <a href="bg-remover.html" class="btn btn-sm btn-primary w-100">
+                            <i class="fas fa-play-circle me-1"></i> Use Tool
+                        </a>
+                    </div>
+                </div>
+            </div> -->
+            
+            <!-- JSON Validator -->
+            <!-- <div class="col-lg-4 col-md-6">
+                <div class="tool-card" data-category="code">
+                    <div class="tool-icon code">
+                        <i class="fas fa-brackets-curly"></i>
+                    </div>
+                    
+                    <h4>JSON Validator</h4>
+                    <p class="tool-description">
+                        Validate and format JSON data with syntax highlighting.
+                    </p>
+                    
+                    <div class="tool-stats">
+                        <div class="tool-stat">
+                            <i class="fas fa-star text-warning"></i>
+                            <span>4.7</span>
+                        </div>
+                        <div class="tool-stat">
+                            <i class="fas fa-users text-primary"></i>
+                            <span>7K+</span>
+                        </div>
+                        <div class="tool-stat">
+                            <i class="fas fa-code text-info"></i>
+                            <span>Code</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-3">
+                        <a href="json-validator.html" class="btn btn-sm btn-primary w-100">
+                            <i class="fas fa-play-circle me-1"></i> Use Tool
+                        </a>
+                    </div>
+                </div>
+            </div> -->
+            
+            <!-- Text to Speech -->
+            <!-- <div class="col-lg-4 col-md-6">
+                <div class="tool-card" data-category="text">
+                    <div class="tool-icon text">
+                        <i class="fas fa-volume-up"></i>
+                    </div>
+                    
+                    <div class="tool-badges">
+                        <span class="tool-badge new">New</span>
+                    </div>
+                    
+                    <h4>Text to Speech</h4>
+                    <p class="tool-description">
+                        Convert text to natural sounding speech in multiple languages.
+                    </p>
+                    
+                    <div class="tool-stats">
+                        <div class="tool-stat">
+                            <i class="fas fa-star text-warning"></i>
+                            <span>4.5</span>
+                        </div>
+                        <div class="tool-stat">
+                            <i class="fas fa-users text-primary"></i>
+                            <span>2K+</span>
+                        </div>
+                        <div class="tool-stat">
+                            <i class="fas fa-font text-info"></i>
+                            <span>Text</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-3">
+                        <a href="text-to-speech.html" class="btn btn-sm btn-primary w-100">
+                            <i class="fas fa-play-circle me-1"></i> Use Tool
+                        </a>
+                    </div>
+                </div>
+            </div> -->
+            
+            <!-- CSS Minifier -->
+            <!-- <div class="col-lg-4 col-md-6">
+                <div class="tool-card" data-category="code">
+                    <div class="tool-icon code">
+                        <i class="fab fa-css3-alt"></i>
+                    </div>
+                    
+                    <h4>CSS Minifier</h4>
+                    <p class="tool-description">
+                        Minify and compress CSS files to reduce file size.
+                    </p>
+                    
+                    <div class="tool-stats">
+                        <div class="tool-stat">
+                            <i class="fas fa-star text-warning"></i>
+                            <span>4.6</span>
+                        </div>
+                        <div class="tool-stat">
+                            <i class="fas fa-users text-primary"></i>
+                            <span>6K+</span>
+                        </div>
+                        <div class="tool-stat">
+                            <i class="fas fa-code text-info"></i>
+                            <span>Code</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-3">
+                        <a href="css-minifier.html" class="btn btn-sm btn-primary w-100">
+                            <i class="fas fa-play-circle me-1"></i> Use Tool
+                        </a>
+                    </div>
+                </div>
+            </div> -->
+            
+            <!-- Color Picker -->
+            <!-- <div class="col-lg-4 col-md-6">
+                <div class="tool-card" data-category="image">
+                    <div class="tool-icon image">
+                        <i class="fas fa-eye-dropper"></i>
+                    </div>
+                    
+                    <h4>Color Picker</h4>
+                    <p class="tool-description">
+                        Pick colors from images and generate color palettes.
+                    </p>
+                    
+                    <div class="tool-stats">
+                        <div class="tool-stat">
+                            <i class="fas fa-star text-warning"></i>
+                            <span>4.4</span>
+                        </div>
+                        <div class="tool-stat">
+                            <i class="fas fa-users text-primary"></i>
+                            <span>4K+</span>
+                        </div>
+                        <div class="tool-stat">
+                            <i class="fas fa-image text-info"></i>
+                            <span>Image</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-3">
+                        <a href="color-picker.html" class="btn btn-sm btn-primary w-100">
+                            <i class="fas fa-play-circle me-1"></i> Use Tool
+                        </a>
+                    </div>
+                </div>
+            </div> -->
+            
+            <!-- Markdown Editor -->
+            <!-- <div class="col-lg-4 col-md-6">
+                <div class="tool-card" data-category="text">
+                    <div class="tool-icon text">
+                        <i class="fas fa-markdown"></i>
+                    </div>
+                    
+                    <div class="tool-badges">
+                        <span class="tool-badge popular">Popular</span>
+                    </div>
+                    
+                    <h4>Markdown Editor</h4>
+                    <p class="tool-description">
+                        Live markdown editor with preview and HTML export.
+                    </p>
+                    
+                    <div class="tool-stats">
+                        <div class="tool-stat">
+                            <i class="fas fa-star text-warning"></i>
+                            <span>4.8</span>
+                        </div>
+                        <div class="tool-stat">
+                            <i class="fas fa-users text-primary"></i>
+                            <span>9K+</span>
+                        </div>
+                        <div class="tool-stat">
+                            <i class="fas fa-font text-info"></i>
+                            <span>Text</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-3">
+                        <a href="markdown-editor.html" class="btn btn-sm btn-primary w-100">
+                            <i class="fas fa-play-circle me-1"></i> Use Tool
+                        </a>
+                    </div>
+                </div>
+            </div> -->
+            
+            <!-- QR Code Generator -->
+            <!-- <div class="col-lg-4 col-md-6">
+                <div class="tool-card" data-category="converter">
+                    <div class="tool-icon converter">
+                        <i class="fas fa-qrcode"></i>
+                    </div>
+                    
+                    <div class="tool-badges">
+                        <span class="tool-badge featured">Featured</span>
+                    </div>
+                    
+                    <h4>QR Code Generator</h4>
+                    <p class="tool-description">
+                        Generate QR codes for URLs, text, contact info, and more.
+                    </p>
+                    
+                    <div class="tool-stats">
+                        <div class="tool-stat">
+                            <i class="fas fa-star text-warning"></i>
+                            <span>4.9</span>
+                        </div>
+                        <div class="tool-stat">
+                            <i class="fas fa-users text-primary"></i>
+                            <span>11K+</span>
+                        </div>
+                        <div class="tool-stat">
+                            <i class="fas fa-exchange-alt text-info"></i>
+                            <span>Converter</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-3">
+                        <a href="qr-generator.html" class="btn btn-sm btn-primary w-100">
+                            <i class="fas fa-play-circle me-1"></i> Use Tool
+                        </a>
+                    </div>
+                </div>
+            </div> -->
+        </div>
+
+        <!-- View All Button -->
+        <div class="text-center mt-5">
+            <button class="btn btn-primary btn-lg px-5" id="loadMoreBtn" style="display: none;">
+                <i class="fas fa-plus me-2"></i> Load More Tools
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- Recent Tools Section -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h3 class="mb-0">Recently Added <span class="text-primary">Tools</span></h3>
+            <a href="#tools" class="btn btn-outline-primary">View All</a>
+        </div>
+        
+        <div class="row g-4" id="recentTools">
+            <!-- Recent tools will be loaded here -->
+        </div>
+    </div>
+</section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Why Choose <span class="text-primary">Codefy Tools</span>?</h2>
+                <p class="text-muted">Experience the best online toolkit</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card text-center p-4 h-100">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-shield-alt fa-2x text-primary"></i>
+                        </div>
+                        <h4 class="mb-3">100% Secure</h4>
+                        <p class="text-muted">
+                            All tools run in your browser. Your files and data never leave your computer.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="feature-card text-center p-4 h-100">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-bolt fa-2x text-success"></i>
+                        </div>
+                        <h4 class="mb-3">Lightning Fast</h4>
+                        <p class="text-muted">
+                            Process files instantly with our optimized tools. No waiting for uploads.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="feature-card text-center p-4 h-100">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-infinity fa-2x text-info"></i>
+                        </div>
+                        <h4 class="mb-3">Unlimited Use</h4>
+                        <p class="text-muted">
+                            No limits, no watermarks, no subscriptions. Use our tools as much as you want.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="feature-card text-center p-4 h-100">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-mobile-alt fa-2x text-warning"></i>
+                        </div>
+                        <h4 class="mb-3">Mobile Friendly</h4>
+                        <p class="text-muted">
+                            Works perfectly on all devices - desktop, tablet, and mobile.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="feature-card text-center p-4 h-100">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-sync-alt fa-2x text-primary"></i>
+                        </div>
+                        <h4 class="mb-3">Auto Update</h4>
+                        <p class="text-muted">
+                            Tools are constantly improved and updated with new features.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="feature-card text-center p-4 h-100">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-heart fa-2x text-danger"></i>
+                        </div>
+                        <h4 class="mb-3">Completely Free</h4>
+                        <p class="text-muted">
+                            All tools are free forever. No hidden costs or premium plans.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">How It <span class="text-primary">Works</span></h2>
+                <p class="text-muted">Three simple steps to use any tool</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="step-card text-center p-4">
+                        <div class="step-number">1</div>
+                        <h4 class="mb-3">Choose Tool</h4>
+                        <p class="text-muted">
+                            Browse our collection and select the tool you need.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="step-card text-center p-4">
+                        <div class="step-number">2</div>
+                        <h4 class="mb-3">Upload/Input</h4>
+                        <p class="text-muted">
+                            Upload your file or input your data into the tool.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="step-card text-center p-4">
+                        <div class="step-number">3</div>
+                        <h4 class="mb-3">Get Results</h4>
+                        <p class="text-muted">
+                            Process and download your results instantly.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Tools Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h3 class="mb-0">Recently Added <span class="text-primary">Tools</span></h3>
+                <a href="#tools" class="btn btn-outline-primary">View All</a>
+            </div>
+            
+            <div class="row g-4" id="recentTools">
+                <!-- Recent tools will be loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-5 newsletter-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <div class="newsletter-card p-5">
+                        <i class="fas fa-envelope fa-3x text-primary mb-4"></i>
+                        <h2 class="mb-3">Stay Updated</h2>
+                        <p class="text-muted mb-4">
+                            Subscribe to get notified about new tools and updates.
+                        </p>
+                        <div class="input-group mb-3">
+                            <input type="email" class="form-control form-control-lg" 
+                                   placeholder="Enter your email address">
+                            <button class="btn btn-primary btn-lg" type="button">
+                                Subscribe
+                            </button>
+                        </div>
+                        <small class="text-muted">
+                            We respect your privacy. No spam, ever.
+                        </small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <a class="navbar-brand fw-bold d-flex align-items-center mb-3" href="#">
+                        <i class="fas fa-code me-2 text-primary"></i>
+                        <span class="text-primary">Codefy Tools</span>
+                    </a>
+                    <p class="text-muted">
+                        A collection of free, powerful online tools for developers, 
+                        designers, and content creators.
+                    </p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-discord"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5 class="mb-3">Categories</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="footer-link">Image Tools</a></li>
+                        <li><a href="#" class="footer-link">Converters</a></li>
+                        <li><a href="#" class="footer-link">Code Tools</a></li>
+                        <li><a href="#" class="footer-link">Text Tools</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5 class="mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#home" class="footer-link">Home</a></li>
+                        <li><a href="#tools" class="footer-link">All Tools</a></li>
+                        <li><a href="#features" class="footer-link">Features</a></li>
+                        <li><a href="#about" class="footer-link">About</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-4 col-md-4 mb-4">
+                    <h5 class="mb-3">Contact</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <i class="fas fa-envelope me-2 text-primary"></i>
+                            <a href="mailto:contact@codefytools.com" class="footer-link">
+                                contact@codefytools.com
+                            </a>
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt me-2 text-primary"></i>
+                            <span class="text-muted">Made with ❤️ for the developer community</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <hr class="my-4">
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="text-muted mb-0">
+                        © 2024 Codefy Tools. All rights reserved.
+                    </p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="footer-link me-3">Privacy Policy</a>
+                    <a href="#" class="footer-link">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+
+    <!-- Back to Top -->
+    <button id="backToTop" class="btn btn-primary btn-floating">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

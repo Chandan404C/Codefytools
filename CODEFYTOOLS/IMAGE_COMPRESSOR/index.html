@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Compressor | Reduce Image Size</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+
+     <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: rgb(156, 156, 238);">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-qrcode"></i> Image Compressor
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="../index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#how-to">How to Use</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid py-4 main-container">
+        <div class="row justify-content-center">
+            <div class="col-xxl-8 col-xl-10">
+                <div class="card shadow-lg border-0">
+                    <div class="card-header  text-white py-4 background" style="background-color: rgb(56, 56, 240) !important;;">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h1 class="h3 mb-1"><i class="fas fa-compress-alt me-2"></i>Image Compressor</h1>
+                                <p class="mb-0 opacity-75">Reduce image file size while maintaining quality</p>
+                            </div>
+                            <div class="d-none d-md-block">
+                                <span class="badge bg-light text-primary px-3 py-2">KB Based</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card-body p-4 p-md-5">
+                        <div class="row g-4">
+                            <!-- Upload Section -->
+                            <div class="col-12">
+                                <div class="upload-area p-4 p-md-5 text-center border-dashed" id="dropArea">
+                                    <i class="fas fa-cloud-upload-alt fa-3x text-primary mb-3"></i>
+                                    <h4 class="mb-3">Upload an Image</h4>
+                                    <p class="text-muted mb-4">Drag & drop or click to select an image file (JPG, PNG, GIF, etc.)</p>
+                                    <input type="file" id="imageInput" class="d-none" accept="image/*">
+                                    <button class="btn btn-primary btn-lg px-4" id="uploadBtn">
+                                        <i class="fas fa-folder-open me-2"></i>Browse Files
+                                    </button>
+                                    <p class="text-muted small mt-3">Maximum file size: 10MB</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Controls Section -->
+                            <div class="col-12" id="controlsSection" style="display: none;">
+                                <div class="row g-4">
+                                    <div class="col-md-6">
+                                        <div class="card h-100 border">
+                                            <div class="card-body">
+                                                <h5 class="card-title">
+                                                    <i class="fas fa-sliders-h text-primary me-2"></i>Compression Settings
+                                                </h5>
+                                                
+                                                <div class="mb-4">
+                                                    <label class="form-label d-flex justify-content-between">
+                                                        <span>Target Size: <strong><span id="targetSize">-</span> KB</strong></span>
+                                                        <span class="badge bg-secondary" id="qualityIndicator">Quality: -</span>
+                                                    </label>
+                                                    <input type="range" id="sizeSlider" class="form-range" min="10" max="1000" step="1" disabled>
+                                                    <div class="d-flex justify-content-between mt-1">
+                                                        <small class="text-muted">Smaller</small>
+                                                        <small class="text-muted">Larger</small>
+                                                    </div>
+                                                </div>
+                                                
+                                                <div class="d-grid gap-2">
+                                                    <button class="btn btn-outline-primary" id="compressBtn" disabled>
+                                                        <i class="fas fa-compress-alt me-2"></i>Compress Now
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="col-md-6">
+                                        <div class="card h-100 border">
+                                            <div class="card-body">
+                                                <h5 class="card-title">
+                                                    <i class="fas fa-info-circle text-primary me-2"></i>Compression Info
+                                                </h5>
+                                                <div class="mb-3">
+                                                    <div class="d-flex justify-content-between mb-2">
+                                                        <span>Original Size:</span>
+                                                        <strong id="originalSize">-</strong>
+                                                    </div>
+                                                    <div class="d-flex justify-content-between mb-2">
+                                                        <span>Compressed Size:</span>
+                                                        <strong id="compressedSize">-</strong>
+                                                    </div>
+                                                    <div class="d-flex justify-content-between mb-3">
+                                                        <span>Reduction:</span>
+                                                        <strong id="reductionPercent">-</strong>
+                                                    </div>
+                                                    <div class="progress mb-1" style="height: 8px;">
+                                                        <div id="compressionProgress" class="progress-bar bg-success" style="width: 0%"></div>
+                                                    </div>
+                                                    <small class="text-muted d-block text-center">Compression Ratio</small>
+                                                </div>
+                                                
+                                                <div class="alert alert-info small mb-0">
+                                                    <i class="fas fa-lightbulb me-1"></i>
+                                                    You can only reduce image size. Minor size differences are normal due to compression algorithms.
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Preview Section -->
+                            <div class="col-12" id="previewSection" style="display: none;">
+                                <div class="card border">
+                                    <div class="card-body">
+                                        <h5 class="card-title mb-4">
+                                            <i class="fas fa-images text-primary me-2"></i>Image Comparison
+                                        </h5>
+                                        <div class="row g-4">
+                                            <div class="col-md-6 text-center">
+                                                <div class="preview-container">
+                                                    <p class="fw-bold mb-2 text-primary">
+                                                        <i class="fas fa-file-image me-1"></i> Original Image
+                                                    </p>
+                                                    <div class="image-wrapper mb-3">
+                                                        <img id="originalImage" class="img-fluid preview">
+                                                        <div class="image-overlay">Original</div>
+                                                    </div>
+                                                    <div class="size-badge badge bg-secondary">
+                                                        <span id="originalDimensions">-</span> • <span id="originalSizeBadge">-</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            
+                                            <div class="col-md-6 text-center">
+                                                <div class="preview-container">
+                                                    <p class="fw-bold mb-2 text-success">
+                                                        <i class="fas fa-file-archive me-1"></i> Compressed Image
+                                                    </p>
+                                                    <div class="image-wrapper mb-3">
+                                                        <img id="compressedImage" class="img-fluid preview">
+                                                        <div class="image-overlay">Compressed</div>
+                                                    </div>
+                                                    <div class="size-badge badge bg-success">
+                                                        <span id="compressedDimensions">-</span> • <span id="compressedSizeBadge">-</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="text-center mt-4">
+                                            <a id="downloadBtn" class="btn btn-success btn-lg px-4" download="compressed_image.jpg" style="display: none;">
+                                                <i class="fas fa-download me-2"></i>Download Compressed Image
+                                            </a>
+                                            <button id="resetBtn" class="btn btn-outline-secondary ms-2">
+                                                <i class="fas fa-redo me-2"></i>Start Over
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Footer Info -->
+                            <div class="col-12">
+                                <div class="text-center text-muted small">
+                                    <p class="mb-0">
+                                        <i class="fas fa-shield-alt me-1"></i> 
+                                        All processing happens in your browser. Your images are never uploaded to any server.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Features Section -->
+                <div class="row mt-4 g-3">
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 bg-light">
+                            <div class="card-body text-center p-3">
+                                <i class="fas fa-bolt fa-2x text-primary mb-3"></i>
+                                <h6 class="card-title">Fast Processing</h6>
+                                <p class="card-text small">Compress images quickly with our optimized browser-based engine.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 bg-light">
+                            <div class="card-body text-center p-3">
+                                <i class="fas fa-lock fa-2x text-primary mb-3"></i>
+                                <h6 class="card-title">Secure & Private</h6>
+                                <p class="card-text small">Your images stay on your device. No uploads to external servers.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 bg-light">
+                            <div class="card-body text-center p-3">
+                                <i class="fas fa-chart-line fa-2x text-primary mb-3"></i>
+                                <h6 class="card-title">Precise Control</h6>
+                                <p class="card-text small">Adjust compression level with the slider for perfect balance.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

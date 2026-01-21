@@ -1,0 +1,443 @@
+:root {
+    --primary: #4361ee;
+    --primary-dark: #3a56d4;
+    --secondary: #7209b7;
+    --accent: #f72585;
+    --light: #f8f9fa;
+    --dark: #212529;
+    --gray: #6c757d;
+    --success: #4cc9f0;
+    --gradient: linear-gradient(135deg, #4361ee, #7209b7);
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    --radius: 12px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f5f7ff 0%, #f0f2ff 100%);
+    color: var(--dark);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Navigation */
+.navbar {
+    background: var(--gradient);
+    padding: 1rem 0;
+    box-shadow: 0 4px 12px rgba(67, 97, 238, 0.15);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.8rem;
+    color: white !important;
+    display: flex;
+    align-items: center;
+}
+
+.navbar-brand i {
+    margin-right: 10px;
+    font-size: 1.6rem;
+}
+
+/* Hero Section */
+.hero {
+    padding: 2rem 0 1rem;
+    text-align: center;
+}
+
+.hero h1 {
+    font-weight: 700;
+    font-size: 2.5rem;
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    color: var(--gray);
+    max-width: 600px;
+    margin: 0 auto 1rem;
+}
+
+/* Main Card */
+.main-card {
+    background: white;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border: none;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    margin-bottom: 2rem;
+}
+
+.main-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-header {
+    background: var(--gradient);
+    color: white;
+    padding: 1.5rem;
+    border-bottom: none;
+}
+
+.card-header h5 {
+    font-weight: 600;
+    margin: 0;
+    font-size: 1.4rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.card-body {
+    padding: 2rem;
+}
+
+/* Form Elements */
+.input-group {
+    margin-bottom: 1.5rem;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.input-group-text {
+    background: var(--primary);
+    color: white;
+    border: none;
+    font-size: 1.2rem;
+    padding: 0.75rem 1rem;
+}
+
+.form-control {
+    border: 1px solid #e1e5eb;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    transition: all 0.3s;
+    border-left: none;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 0.25rem rgba(67, 97, 238, 0.25);
+    border-color: var(--primary);
+}
+
+.form-label {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--dark);
+}
+
+/* Buttons */
+.btn-primary {
+    background: var(--primary);
+    border: none;
+    padding: 0.9rem 2rem;
+    font-weight: 600;
+    font-size: 1.1rem;
+    border-radius: var(--radius);
+    transition: all 0.3s;
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(67, 97, 238, 0.3);
+}
+
+.btn-success {
+    background: var(--accent);
+    border: none;
+    padding: 0.9rem 2rem;
+    font-weight: 600;
+    font-size: 1.1rem;
+    border-radius: var(--radius);
+    transition: all 0.3s;
+    margin-top: 1rem;
+}
+
+.btn-success:hover {
+    background: #e11575;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(247, 37, 133, 0.3);
+}
+
+/* QR Container */
+.qr-container {
+    background: #f8f9ff;
+    border-radius: var(--radius);
+    padding: 2rem;
+    margin: 1.5rem 0;
+    text-align: center;
+    min-height: 320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px dashed #c1c8ff;
+    position: relative;
+    overflow: hidden;
+}
+
+#qrcode {
+    margin: 0 auto;
+    display: none;
+    position: relative;
+}
+
+#qrcode canvas {
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e1e5eb;
+}
+
+.placeholder-qr {
+    width: 200px;
+    height: 200px;
+    background: #f0f2ff;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--gray);
+    margin-bottom: 1rem;
+}
+
+.placeholder-qr i {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: #b8c1ff;
+}
+
+/* Color Options */
+.color-options {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+
+.color-option {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 3px solid transparent;
+    transition: all 0.2s;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+.color-option:hover {
+    transform: scale(1.1);
+}
+
+.color-option.active {
+    border-color: var(--dark);
+    transform: scale(1.1);
+}
+
+/* File Upload */
+.file-upload {
+    position: relative;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.file-upload input[type="file"] {
+    position: absolute;
+    top: 0;
+    right: 0;
+    min-width: 100%;
+    min-height: 100%;
+    font-size: 100px;
+    text-align: right;
+    filter: alpha(opacity=0);
+    opacity: 0;
+    outline: none;
+    background: white;
+    cursor: pointer;
+    display: block;
+}
+
+.file-upload-label {
+    display: block;
+    padding: 12px 15px;
+    background: #f0f2ff;
+    border-radius: 8px;
+    text-align: center;
+    cursor: pointer;
+    border: 1px dashed #c1c8ff;
+    transition: all 0.3s;
+    color: var(--gray);
+}
+
+.file-upload-label:hover {
+    background: #e4e8ff;
+    border-color: var(--primary);
+}
+
+/* Range Slider */
+.range-container {
+    margin-top: 10px;
+}
+
+input[type="range"] {
+    width: 100%;
+    height: 8px;
+    border-radius: 5px;
+    background: #e0e4ff;
+    outline: none;
+    -webkit-appearance: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--primary);
+    cursor: pointer;
+    border: 3px solid white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Loading Animation */
+.loading-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.95);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+    border-radius: 12px;
+    display: none;
+}
+
+.spinner {
+    width: 60px;
+    height: 60px;
+    border: 5px solid #f0f2ff;
+    border-top: 5px solid var(--primary);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-bottom: 15px;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Features Section */
+.features {
+    padding: 2rem 0;
+}
+
+.feature-card {
+    background: white;
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: var(--shadow);
+    height: 100%;
+    transition: all 0.3s;
+    border: 1px solid #f0f2ff;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.feature-icon {
+    width: 70px;
+    height: 70px;
+    background: var(--gradient);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+    color: white;
+    font-size: 1.8rem;
+}
+
+/* Alert */
+.alert {
+    border-radius: var(--radius);
+    border: none;
+    padding: 1rem 1.5rem;
+    margin-top: 1.5rem;
+    display: none;
+}
+
+/* Footer */
+.footer {
+    background: var(--dark);
+    color: white;
+    padding: 2rem 0;
+    margin-top: 3rem;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 1.2rem;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: var(--accent);
+}
+
+/* Animation for generated QR */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.qr-generated {
+    animation: fadeInUp 0.5s ease forwards;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+    
+    .card-body {
+        padding: 1.5rem;
+    }
+    
+    .color-options {
+        justify-content: center;
+    }
+    
+    .qr-container {
+        min-height: 280px;
+        padding: 1.5rem;
+    }
+}
